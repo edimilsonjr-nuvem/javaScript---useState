@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import CadastroNomes from './components/cadastroNomes/CadastroNomes'
+import CadastroObjetos from './components/cadastroObjetos/CadastroObjetos'
 
 
 function App() {
   
   return (
    <>
-    <CadastroNomes />
+    <CadastroObjetos />
    </>
   )
 }
