@@ -1,12 +1,12 @@
 import { useState } from 'react'
-import CadastroObjetos from './components/cadastroObjetos/CadastroObjetos'
-
+import ListaUsuarios from './components/listaUsuarios/ListaUsuarios'
+import ListarGitHub from './components/listaUsuarios/ListarGitHub'
 
 function App() {
   
   return (
    <>
-    <CadastroObjetos />
+    <ListarGitHub />
    </>
   )
 }

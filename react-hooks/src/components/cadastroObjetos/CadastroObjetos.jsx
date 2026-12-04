@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './CadastroObjetos.css'
+
 
 function CadastroObjetos() {
     const [nome, setNome] = useState('')
