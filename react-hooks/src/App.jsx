@@ -1,11 +1,12 @@
-import Names from './components/Names/Names.jsx'
+import { useState } from 'react'
+import CadastroNomes from './components/cadastroNomes/CadastroNomes'
 
 
 function App() {
   
   return (
    <>
-    <Names />
+    <CadastroNomes />
    </>
   )
 }
