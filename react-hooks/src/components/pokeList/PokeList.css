@@ -1,0 +1,119 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(
+        180deg,
+        #1769aa 0%,
+        #4da3df 35%,
+        #b9e4f9 70%,
+        #f5fbff 100%
+    );
+
+    background-attachment: fixed;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Container dos Pokémons */
+.pokemon-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Card de cada Pokémon */
+.pokemon-card {
+    background: #f8fbff;
+    border: 2px solid #8ba9c2;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 210px;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        filter 0.3s ease,
+        border-color 0.3s ease;
+
+    cursor: pointer;
+}
+
+/* Nome do Pokémon */
+.pokemon-card h3 {
+    color: #263238;
+    font-size: 20px;
+    text-transform: capitalize;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* Imagem do Pokémon */
+.pokemon-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+/* Animação ao passar o mouse */
+.pokemon-card:hover {
+    transform: translateY(-10px) scale(1.04);
+    background: #dceaf5;
+    filter: brightness(0.90);
+
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.3);
+    border-color: #527b9e;
+}
+
+/* Animação da imagem */
+.pokemon-card:hover img {
+    transform: scale(1.15);
+}
+
+/* Efeito no nome */
+.pokemon-card:hover h3 {
+    color: #1769aa;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .pokemon-container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .pokemon-card {
+        min-height: 170px;
+        padding: 12px;
+    }
+
+    .pokemon-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .pokemon-card h3 {
+        font-size: 16px;
+    }
+}

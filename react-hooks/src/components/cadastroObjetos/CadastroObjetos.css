@@ -1,230 +1,104 @@
-
-/* CONFIGURAÇÕES GERAIS */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+section {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f1f2f4;
-    min-height: 100vh;
+    background: #f1f5f9;
 }
-
-/* CONTAINER PRINCIPAL */
-
-section {
-    position: relative;
-    width: 90%;
-    max-width: 1000px;
-    margin: 55px auto;
-    padding: 35px;
-    background: transparent;
-    box-shadow: none;
-}
-
-/* PRIMEIRO CARD - CADASTRO */
-
-section::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 370px;
-    background-color: #ffffff;
-    border-radius: 17px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
-    z-index: -1;
-}
-
-/* TÍTULO */
 
 h1 {
     text-align: center;
-    color: #252525;
+    color: #1e293b;
+    margin-bottom: 30px;
     font-size: 28px;
-    margin-bottom: 32px;
 }
-
-/* INPUTS */
 
 input {
     display: block;
     width: 100%;
-    padding: 15px;
-    margin-bottom: 18px;
-    border: 1px solid #dcdcdc;
+    padding: 13px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
     border-radius: 9px;
-    background-color: #ffffff;
-    font-size: 15px;
     outline: none;
-    transition: 0.3s;
+    font-size: 15px;
+    transition: 0.2s;
 }
 
 input:focus {
-    border-color: #3984ed;
-    box-shadow: 0 0 5px rgba(57, 132, 237, 0.25);
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
 }
 
-/* BOTÕES */
-
 button {
+    padding: 11px 16px;
     border: none;
-    padding: 12px 19px;
-    border-radius: 7px;
+    border-radius: 8px;
+    background: #2563eb;
     color: white;
     font-size: 14px;
     font-weight: bold;
     cursor: pointer;
-
-    transition:
-        background-color 0.25s ease,
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
+    transition: 0.2s;
+    margin: 5px 5px 5px 0;
 }
 
 button:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 9px rgba(0, 0, 0, 0.15);
+    background: #1d4ed8;
+    transform: translateY(-2px);
 }
 
-/* SALVAR */
-
-section > button:first-of-type {
-    background-color: #2878e8;
+button:active {
+    transform: scale(0.97);
 }
-
-section > button:first-of-type:hover {
-    background-color: #1d5fbd;
-}
-
-/* CANCELAR */
-
-section > button:nth-of-type(2) {
-    background-color: #6c757d;
-    margin-left: 8px;
-}
-
-section > button:nth-of-type(2):hover {
-    background-color: #545b62;
-}
-
-/* SEGUNDO CARD - ESTOQUE */
 
 ul {
     list-style: none;
+    margin-top: 25px;
+}
 
-    background-color: #ffffff;
-    width: calc(100% + 70px);
-
-    margin-top: 110px;
-    margin-left: -35px;
-
-    padding: 30px 35px;
-    border-radius: 17px;
-
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
-
+li {
     display: flex;
-    flex-direction: column;
-    gap: 15px;
-
-    min-height: 150px;
-}
-
-/* TÍTULO DO SEGUNDO CARD */
-
-ul::before {
-    content: "Itens cadastrados";
-    display: block;
-    color: #252525;
-    font-size: 23px;
-    font-weight: bold;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #e5e5e5;
-}
-
-/* MENSAGEM QUANDO NÃO EXISTEM OBJETOS */
-
-ul:empty::after {
-    content: "Nenhum item cadastrado ainda.";
-    display: block;
-    text-align: center;
-    color: #999999;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
     padding: 15px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    color: #334155;
     font-size: 15px;
 }
 
-/* CARD INDIVIDUAL DOS OBJETOS */
-
-li {
-    background-color: #f8f9fa;
-    border: 1px solid #e5e5e5;
-    padding: 20px;
-    border-radius: 10px;
-
-    color: #333333;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-
-    transition: 0.25s;
+li button {
+    margin-left: auto;
 }
 
-li:hover {
-    border-color: #c5d8f5;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+li button:last-child {
+    background: #0f766e;
 }
 
-/* BOTÃO REMOVER */
-
-li button:first-of-type {
-    background-color: #e53935;
+li button:last-child:hover {
+    background: #115e59;
 }
 
-li button:first-of-type:hover {
-    background-color: #bd2926;
-}
-
-/* BOTÃO ALTERAR */
-
-li button:last-of-type {
-    background-color: #8e44ad;
-}
-
-li button:last-of-type:hover {
-    background-color: #703588;
-}
-
-/* RESPONSIVIDADE */
-
-@media (max-width: 600px) {
-
+@media (max-width: 480px) {
     section {
-        width: 94%;
-        margin: 30px auto;
-        padding: 22px;
-    }
-
-    section::before {
-        height: 350px;
+        width: 95%;
+        margin: 25px auto;
+        padding: 20px;
     }
 
     h1 {
         font-size: 23px;
-    }
-
-    ul {
-        width: calc(100% + 44px);
-        margin-left: -22px;
-        margin-top: 110px;
-        padding: 22px;
     }
 
     li {
@@ -233,7 +107,6 @@ li button:last-of-type:hover {
     }
 
     li button {
-        width: 100%;
-        margin: 3px 0;
+        margin-left: 0;
     }
 }

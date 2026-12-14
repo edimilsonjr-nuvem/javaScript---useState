@@ -1,0 +1,186 @@
+
+/* ===== CONFIGURAÇÕES GERAIS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #edf2f4;
+    font-family: 'Segoe UI', sans-serif;
+    color: #263746;
+    padding: 50px 20px;
+}
+
+/* ===== CONTAINER PRINCIPAL ===== */
+
+section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 55px;
+    background: #ffffff;
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(35, 55, 70, 0.08);
+}
+
+/* ===== TÍTULO ===== */
+
+h1 {
+    text-align: center;
+    font-size: 34px;
+    color: #234e52;
+    margin-bottom: 38px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+h1::after {
+    content: "──────  ✦  ──────";
+    display: block;
+    font-size: 15px;
+    color: #70a9a1;
+    margin-top: 14px;
+    letter-spacing: 3px;
+}
+
+/* ===== CAMPOS ===== */
+
+input {
+    display: block;
+    width: 100%;
+    padding: 15px 18px;
+    margin-bottom: 18px;
+    border: 1px solid #dce5e8;
+    border-radius: 8px;
+    background: #f8fafb;
+    color: #263746;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #96a5ad;
+}
+
+input:focus {
+    border-color: #70a9a1;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(112, 169, 161, 0.15);
+}
+
+/* ===== BOTÕES ===== */
+
+button {
+    padding: 12px 22px;
+    margin: 8px 8px 8px 0;
+    border: none;
+    border-radius: 7px;
+    background: #28666e;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #194c53;
+    transform: translateY(-2px);
+}
+
+/* ===== CATÁLOGO ===== */
+
+ul {
+    list-style: none;
+    margin-top: 38px;
+    border-top: 1px solid #e3eaec;
+    padding-top: 25px;
+}
+
+ul::before {
+    content: "CATÁLOGO DE LIVROS";
+    display: block;
+    color: #28666e;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+li {
+    background: #f4f8f8;
+    border: none;
+    border-left: 4px solid #70a9a1;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 14px;
+    color: #354c57;
+    font-size: 15px;
+    line-height: 1.8;
+    box-shadow: 0 3px 10px rgba(35, 55, 70, 0.04);
+    transition: 0.25s;
+}
+
+li:hover {
+    background: #eaf3f2;
+    transform: translateX(3px);
+}
+
+/* ===== BOTÕES DA LISTA ===== */
+
+li button {
+    font-size: 13px;
+    padding: 9px 16px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+li button:first-of-type {
+    background: #dce9e8;
+    color: #28666e;
+}
+
+li button:first-of-type:hover {
+    background: #c6dcda;
+}
+
+li button:last-of-type {
+    background: #28666e;
+    color: #ffffff;
+}
+
+li button:last-of-type:hover {
+    background: #194c53;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    section {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    li {
+        padding: 14px;
+    }
+
+    li button {
+        padding: 8px 11px;
+    }
+}
